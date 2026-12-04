@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: lilly
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: public
